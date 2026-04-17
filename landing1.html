@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CityHangAround | Elite Onboarding</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap");
+
+:root {
+  /* Premium & Stylish Palette */
+  --primary: #6366f1;
+  --secondary: #ec4899; /* Pinkish Accent */
+  --bg-soft: #fdf2f8;    /* Very Soft Pink Tint */
+  --bg-main: #f8fafc;    /* Soft Cool White */
+  --text-dark: #0f172a;
+  --text-light: #475569;
+  --glass-border: rgba(236, 72, 153, 0.1);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+.container {
+  width: min(1200px, 90vw);
+  margin: 0 auto;
+}
+
+/* --- Stylish Hero with Pink Glow --- */
+header {
+  padding: 120px 0;
+  background: 
+    radial-gradient(circle at 0% 0%, #fdf2f8 0%, transparent 50%),
+    radial-gradient(circle at 100% 100%, #eef2ff 0%, transparent 50%);
+  text-align: center;
+}
+
+.hero-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  border: 1px solid white;
+  padding: 60px 40px;
+  border-radius: 40px;
+  box-shadow: 0 25px 50px -12px rgba(236, 72, 153, 0.1);
+}
+
+h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+h1 span {
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* --- Button Styling --- */
+.btn-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.btn {
+  padding: 18px 40px;
+  border-radius: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  transition: 0.4s;
+}
+
+.btn-primary {
+  background: var(--text-dark);
+  color: white;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.btn-primary:hover {
+  background: var(--secondary);
+  transform: translateY(-3px);
+}
+
+/* --- Sectioning with Distinct Color Changes --- */
+.section {
+  padding: 100px 0;
+}
+
+/* Pink Shaded Section - Clearly visible transition */
+.section-pink {
+  background-color: var(--bg-soft);
+  border-top: 1px solid var(--glass-border);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: var(--text-dark);
+}
+
+/* Premium Image Styling */
+.img-wrapper {
+  position: relative;
+  z-index: 1;
+}
+
+.img-wrapper::before {
+  content: "";
+  position: absolute;
+  top: -20px; right: -20px;
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, #fbcfe8 0%, #e0e7ff 100%);
+  z-index: -1;
+  border-radius: 30px;
+}
+
+.img-wrapper img {
+  width: 100%;
+  border-radius: 25px;
+  display: block;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  border: 4px solid white;
+}
+
+/* --- Features Checklist --- */
+.feature-list {
+  list-style: none;
+  margin-top: 30px;
+}
+
+.feature-list li {
+  margin-bottom: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.feature-list li::before {
+  content: "✦";
+  color: var(--secondary);
+  font-size: 1.2rem;
+}
+
+/* --- Closing CTA Section --- */
+.cta-footer {
+  margin: 60px 0 100px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border-radius: 50px;
+  padding: 80px;
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-footer h3 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Mobile Fixes */
+@media (max-width: 850px) {
+  .grid { grid-template-columns: 1fr; text-align: center; }
+  .img-wrapper { order: -1; margin-bottom: 40px; }
+  .cta-footer { padding: 40px 20px; border-radius: 30px; }
+}
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="hero-card">
+        <p style="text-transform: uppercase; letter-spacing: 2px; font-weight: 700; color: var(--secondary); font-size: 0.8rem; margin-bottom: 15px;">Elite Seller Network</p>
+        <h1>Get More Customers <span>Without Paid Ads</span></h1>
+        <p style="color: var(--text-light); font-size: 1.2rem;">Join the premium local ecosystem designed to scale your business inquiries organically.</p>
+        <div class="btn-group">
+          <button class="btn btn-primary">Start My Journey</button>
+          <button class="btn" style="background: white; border: 1px solid #ddd;">Watch Demo</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="grid">
+          <div>
+            <h2>Why Local Businesses Struggle Online</h2>
+            <p style="color: var(--text-light);">Traditional digital marketing is cluttered. We cut through the noise by placing your business directly in front of intent-driven local customers.</p>
+          </div>
+          <div class="img-wrapper">
+            <img src="image/img1.jpg" alt="Business Growth">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pink">
+      <div class="container">
+        <div class="grid">
+          <div class="img-wrapper" style="transform: rotate(-2deg);">
+            <img src="image/img2.jpg" alt="Local Strategy">
+          </div>
+          <div>
+            <h2>Customers Find You Directly</h2>
+            <p style="color: var(--text-light); margin-bottom: 20px;">We leverage hyper-local search algorithms to ensure your shop is the first choice for every "near me" inquiry.</p>
+            <ul class="feature-list">
+              <li>Direct WhatsApp Integration</li>
+              <li>Real-time Inquiry Dashboard</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid">
+          <div>
+            <h2>Influencer & Community Power</h2>
+            <p style="color: var(--text-light);">Our ecosystem connects you with local voices who build genuine trust for your brand within the community.</p>
+          </div>
+          <div class="img-wrapper">
+            <img src="image/img3.jpg" alt="Influencer Community">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="cta-footer">
+        <h3>Scale Your Shop Today.</h3>
+        <p style="color: #94a3b8; margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto;">Don't let competitors take your local leads. Secure your spot in the CityHangAround network now.</p>
+        <button class="btn" style="background: var(--secondary); color: white; border-radius: 15px;">👉 Claim My Free Listing</button>
+        
+        <div style="position: absolute; bottom: -20px; right: -20px; width: 150px; height: 150px; background: var(--secondary); filter: blur(80px); opacity: 0.3;"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer style="padding: 40px; text-align: center; border-top: 1px solid var(--glass-border);">
+    <p style="font-weight: 700;">© 2026 CityHangAround</p>
+  </footer>
+
+</body>
+</html>
